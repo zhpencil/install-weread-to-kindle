@@ -1,0 +1,4 @@
+# Shell scriptlets and app sources must stay LF: they run on the Kindle.
+* text=auto eol=lf
+*.png binary
+*.ps1 text eol=crlf
